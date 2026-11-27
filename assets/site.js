@@ -32,3 +32,17 @@
     wide.addEventListener('change', function (event) { if (event.matches) setOpen(false); });
   }
 })();
+
+// Links to other websites (Instagram, LinkedIn, partners…) open in a new tab.
+(function () {
+  var here = location.hostname.replace(/^www\./, '');
+  document.querySelectorAll('a[href]').forEach(function (link) {
+    if (!/^https?:$/i.test(link.protocol)) return;
+    var host = link.hostname.replace(/^www\./, '');
+    if (!host || host === here) return;
+    link.target = '_blank';
+    var rel = (link.getAttribute('rel') || '').split(/\s+/).filter(Boolean);
+    if (rel.indexOf('noopener') < 0) rel.push('noopener');
+    link.setAttribute('rel', rel.join(' '));
+  });
+})();
