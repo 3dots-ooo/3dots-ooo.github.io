@@ -1,9 +1,9 @@
 ---
 title: Culture Finance Standard
 order: 100
-image: https://static1.squarespace.com/static/68f893344fb5c35a978251f4/68f8971bf4ff4f09f2777ae2/6a662faeef2b920f898de33e/1785082563175/Cultivate-1.jpg?format=1500w
+image: /assets/uploads/cultivate-1.jpg
 gallery:
-  - https://images.squarespace-cdn.com/content/v1/68f893344fb5c35a978251f4/a82ba302-e6b5-46fb-b89d-aba1ec1ccf12/BOZCAADA_CAZ_FEST_28_TEMMUZ_MAIL_SIZE+%28307%29.jpg?format=1500w
+  - /assets/uploads/bozcaada-caz-fest-28-temmuz-mail-size-307.jpg
 ---
 **Climate** has its standards.
 

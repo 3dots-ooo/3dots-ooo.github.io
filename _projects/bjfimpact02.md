@@ -1,9 +1,9 @@
 ---
 title: BJF Impact Report 02
 order: 70
-image: https://static1.squarespace.com/static/68f893344fb5c35a978251f4/68f8971bf4ff4f09f2777ae2/68f8971cf4ff4f09f2777c90/1761594037886/Bozcaada_-_ISS027.jpeg?format=1500w
+image: /assets/uploads/bozcaada-iss027.jpg
 gallery:
-  - https://images.squarespace-cdn.com/content/v1/68f893344fb5c35a978251f4/65d7740f-4215-4aed-ad4d-4e7993e70493/EKI%CC%87P+FOTOG%CC%86RAFLARI-8.jpg?format=1500w
+  - /assets/uploads/ekip-fotograflari-8.jpg
 ---
 ## Bozcaada Jazz Festival Impact Report, 2023 and 2025
 

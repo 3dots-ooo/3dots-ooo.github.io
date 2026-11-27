@@ -1,7 +1,7 @@
 ---
 title: Inspire, Türkiye, Consultancy
 order: 60
-image: https://static1.squarespace.com/static/68f893344fb5c35a978251f4/68f8971bf4ff4f09f2777ae2/68f8971bf4ff4f09f2777bb5/1764860056230/INSPIRE.png?format=1500w
+image: /assets/uploads/inspire.png
 ---
 [INSPIRE](https://inspireturkiye.com/) is a capacity-building project under the Ministry of Industry and Technology’s Competitive Sectors Program, funded through EU–Türkiye cooperation. Led by the General Directorate of Development Agencies with support from the Istanbul and Izmir agencies, its goal is to strengthen Türkiye’s creative economy. Launched on February 14, 2024, INSPIRE supports sustainable, effective policies and better coordination between public institutions and creative businesses through Policy Labs and Masterclasses.
 

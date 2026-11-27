@@ -1,7 +1,7 @@
 ---
 title: UNDP Kosovo, Consultancy
 order: 40
-image: https://static1.squarespace.com/static/68f893344fb5c35a978251f4/68f8971bf4ff4f09f2777ae2/68f8971cf4ff4f09f2777c28/1764847188670/Aro+Ha_0380.jpg?format=1500w
+image: /assets/uploads/aro-ha-0380.jpg
 ---
 **We were commissioned by UNDP Kosovo in 2025.**
 

@@ -1,10 +1,10 @@
 ---
 title: Bozcaada Viticulture Fund
 order: 80
-image: https://static1.squarespace.com/static/68f893344fb5c35a978251f4/68f8971bf4ff4f09f2777ae2/68f8971cf4ff4f09f2777cad/1764851300343/11.jpg?format=1500w
+image: /assets/uploads/11.jpg
 gallery:
-  - https://images.squarespace-cdn.com/content/v1/68f893344fb5c35a978251f4/62442098-c658-46df-9e68-4f1ffbea1058/DSC00130-2.jpg?format=1500w
-  - https://images.squarespace-cdn.com/content/v1/68f893344fb5c35a978251f4/43dd6b31-fdf9-4561-a381-02d1424e7c31/Bozcaada+Viticulture+Fund.jpg?format=1500w
+  - /assets/uploads/dsc00130-2-2.jpg
+  - /assets/uploads/bozcaada-viticulture-fund.jpg
 ---
 Co-developed with [**Alethina Impact**](https://www.alethina.com/).
 

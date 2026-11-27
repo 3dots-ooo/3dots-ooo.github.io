@@ -3,7 +3,7 @@ title: Impact Investing and Alternative Financing in Cultural and Creative Indus
 date: 2025-10-31
 time: 13:00–17:30
 location: İPA Habitat, Şişli, Istanbul
-image: https://images.squarespace-cdn.com/content/v1/68f893344fb5c35a978251f4/1761594465893-67K8GH70N7YT5JTZ8SXS/1760017980694.jpg?format=1500w
+image: /assets/uploads/1760017980694.jpg
 ---
 We are meeting on Friday, October 31st, for the “**Impact Investing and Alternative Financing in Cultural and Creative Industries**” event!
 

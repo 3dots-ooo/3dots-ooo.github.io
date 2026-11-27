@@ -1,13 +1,13 @@
 ---
 title: Venture – Bozcaada Jazz Festival
 order: 50
-image: https://static1.squarespace.com/static/68f893344fb5c35a978251f4/68f8971bf4ff4f09f2777ae2/68f8971bf4ff4f09f2777b30/1761237614633/Bozcaada+Caz+Konserler+%2855%29.JPG?format=1500w
+image: /assets/uploads/bozcaada-caz-konserler-55.jpg
 ---
 ## Bozcaada Jazz Festival; our yearly celebration. A gathering of inspiration, fun, hugging friends, networking, exchange of feelings.
 
 In 2026, we’re celebrating the 10th year. Can you imagine?
 
-![](https://images.squarespace-cdn.com/content/v1/68f893344fb5c35a978251f4/330660c1-da1c-4a58-bbff-3cbe1946c2db/WhatsApp+Image+2021-08-21+at+21.23.26+%281%29.jpeg?format=1500w) ![](https://images.squarespace-cdn.com/content/v1/68f893344fb5c35a978251f4/8d98404d-7499-4f55-af8c-98027465891e/BuyukEvAblukada_BozcaadaCazFestivali_22_08_2021_35.jpg?format=1500w)
+![](/assets/uploads/whatsapp-image-2021-08-21-at-21.23.26-1.jpg) ![](/assets/uploads/buyukevablukada-bozcaadacazfestivali-22-08-2021-35.jpg)
 
 ## Jazz, experimental & more
 
@@ -17,7 +17,7 @@ Now the festival has 3 different stages. Together with pop up concerts around th
 
 Bozcaada Jazz Festival aims to promote today’s music centered around jazz and improvised music but not limited to it.
 
-![](https://images.squarespace-cdn.com/content/v1/68f893344fb5c35a978251f4/ec55f35c-6bf3-4475-91a7-074bb6b7ee7e/BozcaadaCazFestivali_Bozcaada_20_08_2021_3.jpg?format=1500w)
+![](/assets/uploads/bozcaadacazfestivali-bozcaada-20-08-2021-3.jpg)
 
 ## BCF ‘Keşif’
 
@@ -29,7 +29,7 @@ Keşif is where entertainment meets inspiration. It’s now gotten to a point th
 
 One can rightfully ask, what is Keşif? It means ‘discovery’ in Turkish.
 
-![](https://images.squarespace-cdn.com/content/v1/68f893344fb5c35a978251f4/3bb324fc-41ab-4542-b45c-a8c9f6ca2d97/WhatsApp+Image+2021-08-21+at+23.45.18.jpeg?format=1500w)
+![](/assets/uploads/whatsapp-image-2021-08-21-at-23.45.18.jpg)
 
 ## Join us in Bozcaada each September
 

@@ -1,9 +1,9 @@
 ---
 title: Bursa Theatre Entrepreneurship Fund
 order: 90
-image: https://static1.squarespace.com/static/68f893344fb5c35a978251f4/68f8971bf4ff4f09f2777ae2/6a0cb9a8d66b105f818a67e2/1785081657985/bursa-sehir-tiyatrosu_3281744040657.jpg?format=1500w
+image: /assets/uploads/bursa-sehir-tiyatrosu-3281744040657.jpg
 gallery:
-  - https://images.squarespace-cdn.com/content/v1/68f893344fb5c35a978251f4/0630b7d1-34fb-4fb8-9e17-c55339d221b5/Screenshot+2026-05-19+at+22.34.35.png?format=1500w
+  - /assets/uploads/screenshot-2026-05-19-at-22.34.35.png
 ---
 ## Bursa Feyha Çelenk Theatre Entrepreneurship Support Program
 

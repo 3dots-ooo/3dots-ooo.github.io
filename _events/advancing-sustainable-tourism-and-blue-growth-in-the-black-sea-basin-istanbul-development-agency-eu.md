@@ -3,7 +3,7 @@ title: Advancing Sustainable Tourism and Blue Growth in the Black Sea Basin – 
 date: 2025-11-13
 time: 13:00–14:00
 location: ""
-image: https://images.squarespace-cdn.com/content/v1/68f893344fb5c35a978251f4/1764266666102-260B6CG527YUDFJOTMXF/244A0832.JPG?format=1500w
+image: /assets/uploads/244a0832.jpg
 ---
 **Collaborating for Sustainable Tourism: Multi-stakeholder Approach in Action**
 
