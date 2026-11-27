@@ -15,12 +15,6 @@ title: Home
   </div>
 </section>
 
-<section class="about" id="about-us" aria-label="About us">
-  <div class="wrap">
-    <div class="about-text">{{ home.about | markdownify }}</div>
-  </div>
-</section>
-
 <section class="services" id="services" aria-labelledby="services-title">
   <div class="wrap">
     <h2 class="section-title" id="services-title">{{ home.services_heading }}</h2>
@@ -29,9 +23,16 @@ title: Home
       <li class="pillar">
         <h3><span class="pillar-num">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span><span class="pillar-bar" aria-hidden="true">|</span>{{ item.title }}</h3>
         <p>{{ item.text }}</p>
+        {%- assign ex_count = item.examples | size %}
+        {%- if ex_count > 0 %}
+        <p class="examples">{% if ex_count > 1 %}Examples{% else %}Example{% endif %}: {% for ex in item.examples %}<a href="{{ ex.url | relative_url }}">{{ ex.label }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+        {%- endif %}
       </li>
       {%- endfor %}
     </ul>
+    {%- if home.worked_with and home.worked_with != "" %}
+    <p class="worked-with"><strong>{{ home.worked_with_label }}:</strong> {{ home.worked_with }}</p>
+    {%- endif %}
   </div>
 </section>
 

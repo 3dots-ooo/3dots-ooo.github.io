@@ -1,18 +1,38 @@
 intro: Through **policy making**, **ecosystem building**, and **innovative finance**, we design the conditions for culture to thrive.
 headline: Let’s choose to invest in creativity!
 hero_image: /assets/uploads/unsplash-image-m7lppp9mnwe.jpg
-about: |
-  As entrepreneurs ourselves, we are always on the lookout for the next challenges and the people who are eager to solve them. Collaboration is at the heart of our work, and we believe in doing it boldly. Being practitioners rather than just dreamers, it is our pure intention to design hands-on processes.
-
-  Because our world changes so quickly, we need challengers who constantly learn and develop new skills to thrive in uncertain times. Motivation to co-create unifies and provides us with an outlet for creativity in order to overcome today’s challenges by preparing for tomorrow’s opportunities.
 services_heading: We connect creative vision with the resources & effort needed to make it a reality.
 services:
-  - title: Policy & Research
-    text: We shape cultural strategies, produce evidence-based analysis, and contribute to policymaking that reflects the realities of creative work.
-  - title: Ecosystem Building
-    text: From community programs to institutional collaborations, we design frameworks that strengthen the conditions for cultural practices to grow.
-  - title: Investment & Funds
-    text: We create and pilot alternative funding models — including grants, recoverable finance, and hybrid tools — tailored for the creative economy.
+  - title: Accelerators and entrepreneurship programmes
+    text: We multiply entrepreneurs. We run accelerators and training programmes for founders in culture and the creative industries.
+    examples:
+      - label: 3dots Accelerator
+        url: /projects/3dots-accelerator/
+  - title: Fund design
+    text: We design and pilot funds that bring new money into culture, from grants to recoverable finance and hybrid models.
+    examples:
+      - label: Bursa Theatre Entrepreneurship Fund
+        url: /projects/bkstv/
+      - label: Bozcaada Viticulture Fund
+        url: /projects/viticulturefund/
+      - label: UNDP Kosovo
+        url: /projects/undpkosovo/
+  - title: Impact measurement and strategy
+    text: We measure what cultural organisations and programmes change, and turn it into a strategy they can act on.
+    examples:
+      - label: Culture Finance Standard
+        url: /projects/viticulturefund-sblgl/
+      - label: Fasching
+        url: /projects/fasching/
+      - label: BJF Impact Report
+        url: /projects/bjfimpact02/
+  - title: Venture building in Cultural and Creative Industries
+    text: We build and run cultural ventures of our own, from festivals to record labels, and partner with founders building theirs.
+    examples:
+      - label: Bozcaada Jazz Festival
+        url: /projects/bozcaadajazzfestival/
+worked_with_label: Worked with
+worked_with: UNDP Kosovo, Istanbul Metropolitan Municipality, Bursa Culture, Art and Tourism Foundation, INSPIRE Türkiye, Fasching
 cfs:
   title: Culture Finance Standard
   lead: Our years of work exploring **new financial approaches in culture** have finally come to life in 2026.
