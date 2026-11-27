@@ -10,6 +10,9 @@ title: Home
   <img class="hero-photo" src="{{ home.hero_image | relative_url }}" alt="" fetchpriority="high">
   {%- endif %}
   <div class="wrap hero-inner">
+    {%- if home.tagline and home.tagline != "" %}
+    <p class="hero-tagline">{{ home.tagline }}</p>
+    {%- endif %}
     <div class="hero-intro">{{ home.intro | markdownify }}</div>
     <h1 class="hero-title">{{ home.headline }}</h1>
   </div>
