@@ -35,14 +35,13 @@ services:
         url: /projects/fasching/
       - label: BJF Impact Report
         url: /projects/bjfimpact02/
-  - title: Venture Building in Cultural and Creative Industries
+  - title: Venture Building in CCI
     text: We build and run cultural ventures of our own, from festivals to record labels, and partner with founders building theirs.
     examples:
       - label: Bozcaada Jazz Festival
         url: /projects/bozcaadajazzfestival/
       - label: Bergama Theatre Festival
-      - label: XJAZZ Istanbul, Ankara, İzmir
-      - label: Lycia Records
+      - label: XJAZZ Berlin & International
       - label: Erişilebilir Her Şey
 worked_with_label: Worked with
 worked_with:
