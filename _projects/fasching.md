@@ -1,12 +1,12 @@
 ---
 title: Fasching, Stockholm
 order: 110
-image: ""
+image: /assets/uploads/fasching-stockholm.jpg
 ---
-**We are working with Fasching, the Stockholm jazz club, on measuring its impact.**
+Fasching has been a home for jazz in Stockholm since 1977. Founded by musicians who wanted a stage of their own, the club is owned today by the people who play and the people who listen. In 2027 it turns 50.
 
-Across 2026 and 2027, we are building an impact framework together with the Fasching team: a theory of change for the club, the indicators that matter for its programming and its community, and a first impact baseline.
+Ahead of the anniversary, we are working with the Fasching team to measure the club’s impact. Together we are building its theory of change, a first impact baseline, and a simple set of indicators for its programming and community that the team can run itself.
 
-The work brings together Fasching’s programming archive, funding and audience data with interviews with artists, promoters and partners.
+The work brings together fifty years of programming records, audience and funding data, and interviews with musicians, technicians, promoters, partners and funders.
 
-The aim is a clear, evidence-based picture of what Fasching contributes to Stockholm’s music scene and cultural life, one the club can use with funders, partners and its audience.
+The aim is a clear, evidence-based picture of what Fasching contributes to Stockholm’s music scene and cultural life. The club can use it with funders, partners and its audience as it heads into its next fifty years.
