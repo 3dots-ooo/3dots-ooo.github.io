@@ -1,5 +1,5 @@
 ---
-title: Fasching, Stockholm
+title: "Fasching Stockholm: 50th Anniversary Impact Report"
 order: 110
 image: /assets/uploads/fasching-stockholm.jpg
 ---
