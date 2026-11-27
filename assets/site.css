@@ -257,7 +257,7 @@ p { margin: 0 0 1em; }
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
   gap: calc(var(--gap) * 1.2) var(--gap);
 }
 
@@ -267,8 +267,10 @@ p { margin: 0 0 1em; }
 .pillar p { margin: 0; color: var(--ink-soft); font-size: 1.0625rem; }
 .pillar .examples { margin-top: 0.75rem; font-family: var(--sans); font-size: 0.92rem; color: var(--ink-soft); }
 .pillar .examples a { color: var(--cobalt); }
-.worked-with { max-width: 52rem; margin: clamp(2.5rem, 5vw, 3.5rem) 0 0; padding-top: 1.5rem; border-top: 1px solid var(--line); font-family: var(--sans); font-size: 1rem; color: var(--ink-soft); }
-.worked-with strong { color: var(--ink); font-weight: 600; }
+.pillar .examples .sep { color: var(--line); }
+.worked-with { margin: clamp(2.5rem, 5vw, 3.5rem) 0 0; padding-top: 1.5rem; border-top: 1px solid var(--line); font-family: var(--sans); }
+.worked-with-label { margin: 0 0 0.6rem; color: var(--ink); font-weight: 600; font-size: 1rem; }
+.worked-with ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.75rem; color: var(--ink-soft); font-size: 1rem; }
 
 /* Home: Culture Finance Standard */
 
