@@ -43,6 +43,7 @@ services:
       - label: Bergama Theatre Festival
       - label: XJAZZ Istanbul, Ankara, İzmir
       - label: Lycia Records
+      - label: Erişilebilir Her Şey
 worked_with_label: Worked with
 worked_with:
   - UNDP Kosovo
