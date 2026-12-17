@@ -74,38 +74,6 @@ title: Home
   </div>
 </section>
 
-{%- assign writing = site.data.substack.publications %}
-{%- assign writing_total = 0 %}
-{%- for pub in writing %}{% assign writing_total = writing_total | plus: pub.posts.size %}{% endfor %}
-{%- if writing_total > 0 %}
-<section class="writing" id="writing" aria-labelledby="writing-title">
-  <div class="wrap">
-    <h2 class="section-title" id="writing-title">{{ home.writing_heading | default: "Writing" }}</h2>
-    <div class="writing-grid">
-      {%- for pub in writing %}
-      {%- if pub.posts.size > 0 %}
-      <div class="writing-col">
-        <h3 class="writing-pub"><a href="{{ pub.home }}">{{ pub.name }}</a></h3>
-        <ul class="writing-list">
-          {%- for post in pub.posts limit: 3 %}
-          <li>
-            <p class="writing-date"><time datetime="{{ post.date }}">{{ post.date | date: "%-d %B %Y" }}</time></p>
-            <h4><a href="{{ post.url }}">{{ post.title | escape }}</a></h4>
-            {%- if post.subtitle and post.subtitle != "" %}
-            <p class="writing-sub">{{ post.subtitle | escape }}</p>
-            {%- endif %}
-          </li>
-          {%- endfor %}
-        </ul>
-        <p class="writing-more"><a href="{{ pub.archive }}">All posts</a><span class="sep" aria-hidden="true"> / </span><a href="{{ pub.subscribe }}">Subscribe</a></p>
-      </div>
-      {%- endif %}
-      {%- endfor %}
-    </div>
-  </div>
-</section>
-{%- endif %}
-
 {%- assign s = site.data.settings %}
 <section class="contact" id="contact-us" aria-labelledby="contact-title">
   <div class="wrap">

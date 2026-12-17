@@ -1,0 +1,39 @@
+---
+layout: default
+title: Articles
+permalink: /articles/
+---
+{%- comment -%}
+  Posts from the 3dots and Culture Finance Standard Substacks, newest first.
+  They live in _data/substack.json, which a scheduled Claude task refreshes twice a month.
+{%- endcomment -%}
+{%- assign pg = site.data.pages.articles %}
+<section class="page-head">
+  <div class="wrap">
+    <h1 class="page-title">{{ pg.title | default: 'Articles' }}</h1>
+    {%- if pg.intro and pg.intro != "" %}
+    <div class="page-lead">{{ pg.intro | markdownify }}</div>
+    {%- endif %}
+  </div>
+</section>
+<div class="wrap">
+  {%- assign all_posts = "" | split: "" %}
+  {%- for pub in site.data.substack.publications %}
+  {%- if pub.posts %}{% assign all_posts = all_posts | concat: pub.posts %}{% endif %}
+  {%- endfor %}
+  {%- assign all_posts = all_posts | sort: "date" | reverse %}
+  <ul class="event-list article-list">
+    {%- for post in all_posts %}
+    <li class="event-item article-item">
+      <p class="event-date"><span class="day">{{ post.date | date: '%-d' }}</span><span class="month">{{ post.date | date: '%b %Y' }}</span></p>
+      <div class="event-main">
+        <h2><a href="{{ post.url }}">{{ post.title | escape }}</a></h2>
+        <p class="event-meta">{{ post.source }}</p>
+        {%- if post.subtitle and post.subtitle != "" %}
+        <p class="event-excerpt">{{ post.subtitle | escape }}</p>
+        {%- endif %}
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+</div>

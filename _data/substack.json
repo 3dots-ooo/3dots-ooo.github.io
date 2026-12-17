@@ -1,0 +1,28 @@
+{
+  "publications": [
+    {
+      "key": "3dots",
+      "name": "3dots",
+      "home": "https://3dotsvs.substack.com",
+      "subscribe": "https://3dotsvs.substack.com/subscribe",
+      "archive": "https://3dotsvs.substack.com/archive",
+      "posts": [
+        {
+          "title": "Culture and Climate Adaptation: You Can't Move the Village",
+          "url": "https://3dotsvs.substack.com/p/culture-and-climate-adaptation-you",
+          "date": "2026-12-16",
+          "subtitle": "The cultural and creative industries are among the least extractive ways to make a living. Adaptation plans still leave them out.",
+          "source": "3dots"
+        }
+      ]
+    },
+    {
+      "key": "cfs",
+      "name": "Culture Finance Standard",
+      "home": "https://culturefinance.substack.com",
+      "subscribe": "https://culturefinance.substack.com/subscribe",
+      "archive": "https://culturefinance.substack.com/archive",
+      "posts": []
+    }
+  ]
+}
