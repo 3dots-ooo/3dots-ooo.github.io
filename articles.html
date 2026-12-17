@@ -8,7 +8,7 @@ permalink: /articles/
   They live in _data/substack.json, which a scheduled Claude task refreshes twice a month.
 {%- endcomment -%}
 {%- assign pg = site.data.pages.articles %}
-<section class="page-head">
+<section class="page-head page-head--compact">
   <div class="wrap">
     <h1 class="page-title">{{ pg.title | default: 'Articles' }}</h1>
     {%- if pg.intro and pg.intro != "" %}

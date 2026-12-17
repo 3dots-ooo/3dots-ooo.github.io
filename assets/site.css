@@ -505,6 +505,8 @@ p { margin: 0 0 1em; }
 
 /* Articles page (posts from our Substacks, kept in _data/substack.json) */
 
+.page-head--compact { padding-block: clamp(2rem, 4.5vw, 3.75rem) clamp(1.75rem, 3.5vw, 3rem); }
+.page-head--compact .page-title { font-size: clamp(2rem, 3.6vw, 2.9rem); letter-spacing: -0.03em; }
 .article-item { grid-template-columns: 6.5rem minmax(0, 1fr); }
 .article-item .event-main { max-width: 46rem; }
 
