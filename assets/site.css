@@ -345,7 +345,7 @@ p { margin: 0 0 1em; }
 /* Home: contact */
 
 .contact { padding-block: var(--space); }
-.contact .section-title { margin-bottom: 2rem; }
+.contact .section-title { margin-bottom: 2rem; font-size: clamp(1.75rem, 3.6vw, 2.75rem); }
 
 .contact-email {
   margin: 0 0 2.5rem;
